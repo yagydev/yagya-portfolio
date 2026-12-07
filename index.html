@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yagya Dev – Sr. AI Architect & Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- CANVAS BACKGROUND -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-brand">YD<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, World! 👋 I'm</p>
+      <h1 class="hero-name">Yagya Dev</h1>
+      <div class="hero-roles">
+        <span class="role-prefix">I'm a </span>
+        <span class="typed-text" id="typed"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-bio">
+        Building intelligent systems that bridge the gap between cutting-edge AI research and real-world applications.
+        Passionate about creating scalable, production-ready AI solutions.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/yagydev" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/yagydev" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://twitter.com/yagydev" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="mailto:yagydev@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <span class="avatar-initials">YD</span>
+        </div>
+        <svg class="ring-svg" viewBox="0 0 200 200">
+          <circle cx="100" cy="100" r="90" fill="none" stroke="url(#grad1)" stroke-width="2" stroke-dasharray="565" stroke-dashoffset="0">
+            <animateTransform attributeName="transform" type="rotate" from="0 100 100" to="360 100 100" dur="12s" repeatCount="indefinite"/>
+          </circle>
+          <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#a855f7"/>
+              <stop offset="100%" style="stop-color:#06b6d4"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <i class="fas fa-chevron-down bounce"></i>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About <span class="accent">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a <strong>Sr. AI Architect & Field Delivery Engineer</strong> with deep expertise in designing and deploying large-scale AI systems.
+            My work spans foundation model fine-tuning, MLOps pipelines, agentic architectures, and enterprise AI integrations.
+          </p>
+          <p>
+            I thrive at the intersection of research and engineering — translating complex AI capabilities into reliable, maintainable, and impactful products.
+            Whether it's building a RAG pipeline, designing multi-agent workflows, or optimizing inference at scale, I bring both strategic vision and hands-on execution.
+          </p>
+          <p>
+            When not building AI systems, I explore emerging research, contribute to open-source, and mentor engineers on their AI journey.
+          </p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Years in AI/ML</span></div>
+            <div class="stat"><span class="stat-num">30+</span><span class="stat-label">Projects Shipped</span></div>
+            <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Enterprise Clients</span></div>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="info-card glass">
+            <i class="fas fa-brain"></i>
+            <h3>AI Architecture</h3>
+            <p>Designing robust AI systems from prototype to production at enterprise scale.</p>
+          </div>
+          <div class="info-card glass">
+            <i class="fas fa-rocket"></i>
+            <h3>Field Delivery</h3>
+            <p>Hands-on delivery of AI solutions that directly impact business outcomes.</p>
+          </div>
+          <div class="info-card glass">
+            <i class="fas fa-code"></i>
+            <h3>Engineering</h3>
+            <p>Full-stack AI engineering including model training, APIs, and cloud infrastructure.</p>
+          </div>
+          <div class="info-card glass">
+            <i class="fas fa-lightbulb"></i>
+            <h3>Innovation</h3>
+            <p>Staying ahead of the curve with LLMs, agents, and multimodal AI.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Tech <span class="accent">Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category glass">
+          <h3><i class="fas fa-robot"></i> AI / ML</h3>
+          <div class="skill-tags">
+            <span>LLMs</span><span>RAG</span><span>LangChain</span><span>LlamaIndex</span>
+            <span>Fine-tuning</span><span>Prompt Engineering</span><span>Agents</span>
+            <span>OpenAI API</span><span>Anthropic Claude</span><span>Hugging Face</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <h3><i class="fas fa-cloud"></i> Cloud & MLOps</h3>
+          <div class="skill-tags">
+            <span>AWS SageMaker</span><span>Azure ML</span><span>GCP Vertex AI</span>
+            <span>Docker</span><span>Kubernetes</span><span>MLflow</span>
+            <span>Airflow</span><span>Terraform</span><span>CI/CD</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <h3><i class="fas fa-code"></i> Languages & Frameworks</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>TypeScript</span><span>FastAPI</span>
+            <span>Node.js</span><span>React</span><span>Next.js</span>
+            <span>PostgreSQL</span><span>Redis</span><span>MongoDB</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <h3><i class="fas fa-database"></i> Data & Search</h3>
+          <div class="skill-tags">
+            <span>Vector DBs</span><span>Pinecone</span><span>Weaviate</span>
+            <span>Elasticsearch</span><span>Spark</span><span>Kafka</span>
+            <span>dbt</span><span>Pandas</span><span>NumPy</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="proficiency">
+        <h3 class="sub-title">Proficiency</h3>
+        <div class="bars">
+          <div class="bar-item">
+            <div class="bar-label"><span>AI/ML Engineering</span><span>95%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="95"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label"><span>Cloud Architecture</span><span>88%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="88"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label"><span>Python / Backend</span><span>92%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="92"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label"><span>Frontend / React</span><span>75%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="75"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label"><span>LLM Ops & Fine-tuning</span><span>90%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="90"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card glass">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-comments"></i></div>
+            <div class="project-links">
+              <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Enterprise RAG Platform</h3>
+          <p>A production-grade Retrieval-Augmented Generation platform supporting multi-tenant document Q&A with hybrid search, re-ranking, and citation tracking.</p>
+          <div class="project-stack">
+            <span>LangChain</span><span>FastAPI</span><span>Pinecone</span><span>GPT-4</span>
+          </div>
+        </div>
+
+        <div class="project-card glass featured">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-network-wired"></i></div>
+            <div class="project-links">
+              <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <span class="featured-badge">Featured</span>
+          <h3>Multi-Agent Workflow Engine</h3>
+          <p>Orchestration framework for autonomous AI agents using tool-use, memory, and planning. Powers complex business workflows with human-in-the-loop controls.</p>
+          <div class="project-stack">
+            <span>AutoGen</span><span>Claude API</span><span>Redis</span><span>Kubernetes</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="project-links">
+              <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>AI-Powered Analytics Engine</h3>
+          <p>Natural language interface over structured data warehouses. Users ask questions in plain English and receive accurate SQL-generated insights with charts.</p>
+          <div class="project-stack">
+            <span>Text-to-SQL</span><span>BigQuery</span><span>Next.js</span><span>GPT-4</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="project-links">
+              <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>LLM Fine-tuning Pipeline</h3>
+          <p>End-to-end pipeline for domain-specific LLM fine-tuning using LoRA/QLoRA on custom datasets, with evaluation, versioning, and serving infrastructure.</p>
+          <div class="project-stack">
+            <span>LoRA</span><span>PEFT</span><span>HuggingFace</span><span>AWS SageMaker</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-eye"></i></div>
+            <div class="project-links">
+              <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Multimodal Document AI</h3>
+          <p>Intelligent document processing system using vision models for layout analysis, OCR, and information extraction from complex PDFs and forms.</p>
+          <div class="project-stack">
+            <span>GPT-4V</span><span>LayoutLM</span><span>Python</span><span>Azure</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="project-links">
+              <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>AI Safety & Guardrails Framework</h3>
+          <p>Modular safety layer for LLM applications — input/output filtering, hallucination detection, PII masking, and audit logging for enterprise compliance.</p>
+          <div class="project-stack">
+            <span>Python</span><span>NeMo Guardrails</span><span>Presidio</span><span>FastAPI</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <div class="timeline-header">
+              <h3>Sr. AI Architect / Field Delivery Engineer</h3>
+              <span class="timeline-company">Current Company</span>
+            </div>
+            <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2023 – Present</span>
+            <ul>
+              <li>Lead architecture design for enterprise AI solutions serving Fortune 500 clients</li>
+              <li>Drive field delivery of RAG, agentic, and fine-tuned LLM systems</li>
+              <li>Collaborate with product and research teams to translate AI capabilities into client value</li>
+              <li>Established internal AI engineering best practices and playbooks</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>LLMs</span><span>RAG</span><span>Agents</span><span>Cloud</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <div class="timeline-header">
+              <h3>Sr. AI / ML Engineer</h3>
+              <span class="timeline-company">Previous Company</span>
+            </div>
+            <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2021 – 2023</span>
+            <ul>
+              <li>Built and deployed ML pipelines for NLP, recommendation, and predictive analytics</li>
+              <li>Fine-tuned transformer models for domain-specific classification and generation tasks</li>
+              <li>Reduced model inference latency by 40% through quantization and caching</li>
+              <li>Mentored junior engineers on ML engineering best practices</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>PyTorch</span><span>HuggingFace</span><span>AWS</span><span>MLflow</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <div class="timeline-header">
+              <h3>ML Engineer</h3>
+              <span class="timeline-company">Earlier Company</span>
+            </div>
+            <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2019 – 2021</span>
+            <ul>
+              <li>Developed ML models for product recommendation and demand forecasting</li>
+              <li>Built data pipelines using Spark and Airflow for large-scale feature engineering</li>
+              <li>Deployed models on GCP with automated retraining and monitoring</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Scikit-learn</span><span>Spark</span><span>GCP</span><span>Airflow</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+      <p class="contact-intro">Have an AI project in mind or want to collaborate? Let's talk.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item glass">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:yagydev@gmail.com">yagydev@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <i class="fab fa-github"></i>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/yagydev" target="_blank">github.com/yagydev</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <i class="fab fa-linkedin"></i>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/yagydev" target="_blank">linkedin.com/in/yagydev</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form glass" id="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Project / Collaboration / Other" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <span class="footer-brand">YD<span class="dot">.</span></span>
+      <p>Built with ❤️ by Yagya Dev &nbsp;·&nbsp; 2024</p>
+      <div class="footer-socials">
+        <a href="https://github.com/yagydev" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/yagydev" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:yagydev@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
