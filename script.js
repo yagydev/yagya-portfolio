@@ -79,11 +79,11 @@
 /* ===== TYPED TEXT ===== */
 (function () {
   const roles = [
-    'Sr. AI Architect',
-    'Field Delivery Engineer',
-    'Sr. AI/ML Engineer',
-    'LLM Systems Builder',
-    'AI Solutions Expert',
+    'Agentic AI Systems',
+    'Multi-Agent Platforms',
+    'RAG Pipelines',
+    'LLM Applications',
+    'Enterprise AI Solutions',
   ];
   const el = document.getElementById('typed');
   let ri = 0, ci = 0, deleting = false;

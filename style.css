@@ -712,6 +712,47 @@ footer {
 }
 .footer-socials a:hover { color: var(--purple); }
 
+/* ===== TIMELINE SUB-LABEL ===== */
+.timeline-sub {
+  font-size: 0.82rem;
+  color: var(--cyan);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  font-family: 'Fira Code', monospace;
+}
+
+/* ===== EDUCATION ===== */
+.edu-section { margin-top: 4rem; }
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+.edu-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  transition: var(--transition);
+}
+.edu-card:hover { transform: translateY(-3px); }
+.edu-card i {
+  font-size: 1.3rem;
+  margin-top: 2px;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  flex-shrink: 0;
+}
+.edu-card div { display: flex; flex-direction: column; gap: 0.2rem; }
+.edu-card strong { font-size: 0.9rem; color: var(--text); }
+.edu-card span { font-size: 0.8rem; color: var(--text-muted); }
+@media (max-width: 768px) {
+  .edu-grid { grid-template-columns: 1fr; }
+}
+
 /* ===== FADE-IN ANIMATION ===== */
 .fade-in {
   opacity: 0;
